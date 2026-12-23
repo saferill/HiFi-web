@@ -962,7 +962,7 @@
     <!-- Live Stats -->
     <section class="section stats" style="padding-top:0;">
       <div class="stat-card">
-        <div class="stat-num" id="stat-radios">14</div>
+        <div class="stat-num" id="stat-radios">12</div>
         <div class="stat-label" data-i18n="stat_radio">Stasiun Radio Live 24/7</div>
         <div class="stat-note" id="stat-radio-note" hidden></div>
       </div>
@@ -1017,7 +1017,7 @@
         <article class="card">
           <div class="card-icon">📻</div>
           <h3 data-i18n="f3_t">Radio Live 24/7 Auto-Heal</h3>
-          <p data-i18n="f3_d">Nikmati 14 stasiun Lofi, Jazz, Pop Hits, hingga berita global yang dicek otomatis setiap 2 jam agar selalu aktif.</p>
+          <p data-i18n="f3_d">Nikmati stasiun Lofi, Jazz, Pop Hits, hingga berita global yang dicek otomatis setiap 2 jam agar selalu aktif.</p>
         </article>
         <article class="card">
           <div class="card-icon">🌍</div>
@@ -1047,7 +1047,7 @@
         <div class="list-box">
           <div class="list-box-head">
             <h3 data-i18n="exp_radio_t">📻 Radio Live 24/7</h3>
-            <span class="live-pill" id="radio-count-pill">14 LIVE</span>
+            <span class="live-pill" id="radio-count-pill">12 LIVE</span>
           </div>
           <label class="sr-only" for="radio-search" data-i18n="radio_search_label">Cari stasiun radio</label>
           <input id="radio-search" class="filter-input" type="search" placeholder="Cari stasiun radio (mis. Lofi, Jazz, Pop)..." disabled />
@@ -1215,6 +1215,7 @@
         download_btn_ready: "Unduh HiFi {tag} ({abi} • {size} MB)",
         version_detecting: "Mendeteksi versi terbaru & arsitektur perangkat...",
         version_ready_auto: "Versi terbaru: {tag} • Dipilih otomatis untuk {abi}",
+        version_ready_universal: "Versi terbaru: {tag} • Universal FOSS APK (cocok untuk semua HP Android)",
         version_ready_rec: "Versi terbaru: {tag} • {abi} direkomendasikan untuk mayoritas HP Android — pilih Universal APK bila gagal dipasang",
         version_desktop_hint: "Versi terbaru: {tag} • Perangkat Desktop terdeteksi — buka tab Desktop atau pilih APK untuk HP Android",
         version_fallback: "Rekomendasi arsitektur: {abi} (pilih Universal APK jika ragu)",
@@ -1222,10 +1223,10 @@
         abi_armv7: "armeabi-v7a (32-bit)",
         abi_x86_64: "x86_64 (64-bit)",
         abi_universal: "Universal APK (Semua HP)",
-        desktop_checking: "Memeriksa installer Desktop (Windows / macOS / Linux) di rilis terbaru...",
-        desktop_found: "Installer Desktop tersedia pada rilis <strong>{dTag}</strong>:",
-        desktop_found_older: "Installer Desktop tersedia pada rilis <strong>{dTag}</strong> (rilis {latestTag} khusus Android):",
-        desktop_none: "Belum ada installer Desktop di rilis terbaru. Jalankan dari source via Gradle: <code>./gradlew :composeApp:run</code>",
+        desktop_checking: "Memeriksa build Desktop (Windows / macOS / Linux) di rilis terbaru...",
+        desktop_found: "Build Desktop tersedia pada rilis <strong>{dTag}</strong>:",
+        desktop_found_older: "Build Desktop tersedia pada rilis <strong>{dTag}</strong> (rilis {latestTag} khusus Android):",
+        desktop_none: "Belum ada build Desktop di rilis terbaru. Jalankan dari source via Gradle: <code>./gradlew :desktopApp:run</code>",
         desktop_error: "Gagal memeriksa installer Desktop. Buka halaman Semua Rilis di GitHub.",
         desktop_rate_limit: "Batas permintaan GitHub API tercapai, coba beberapa saat lagi.",
         desktop_build_btn: "Panduan Build dari Source",
@@ -1250,7 +1251,7 @@
         f2_t: "Lirik Sinkron & Terjemahan Pintar",
         f2_d: "Tampilan lirik ala Apple Music dari LRCLIB & HiFi-lyrics, lengkap dengan dukungan terjemahan otomatis multi-bahasa.",
         f3_t: "Radio Live 24/7 Auto-Heal",
-        f3_d: "Nikmati 14 stasiun Lofi, Jazz, Pop Hits, hingga berita global yang dicek otomatis setiap 2 jam agar selalu aktif.",
+        f3_d: "Nikmati stasiun Lofi, Jazz, Pop Hits, hingga berita global yang dicek otomatis setiap 2 jam agar selalu aktif.",
         f4_t: "Tangga Lagu 100+ Negara",
         f4_d: "Jelajahi Top 50 Indonesia, Global, Korea, Jepang, hingga 100+ negara lain yang diperbarui otomatis langsung dari YouTube Music.",
         f5_t: "Offline Cache & Listen Together",
@@ -1349,6 +1350,7 @@
         download_btn_ready: "Download HiFi {tag} ({abi} • {size} MB)",
         version_detecting: "Detecting latest release & device architecture...",
         version_ready_auto: "Latest release: {tag} • Auto-selected for {abi}",
+        version_ready_universal: "Latest release: {tag} • Universal FOSS APK (works on all Android phones)",
         version_ready_rec: "Latest release: {tag} • {abi} is recommended for most Android phones — pick Universal APK if installation fails",
         version_desktop_hint: "Latest release: {tag} • Desktop device detected — switch to the Desktop tab or pick an APK for Android",
         version_fallback: "Recommended architecture: {abi} (pick Universal APK if unsure)",
@@ -1356,10 +1358,10 @@
         abi_armv7: "armeabi-v7a (32-bit)",
         abi_x86_64: "x86_64 (64-bit)",
         abi_universal: "Universal APK (All Phones)",
-        desktop_checking: "Checking Desktop installers (Windows / macOS / Linux) in latest release...",
-        desktop_found: "Desktop installer available on <strong>{dTag}</strong>:",
-        desktop_found_older: "Desktop installer available on <strong>{dTag}</strong> ({latestTag} is Android-only):",
-        desktop_none: "No Desktop installer in recent releases yet. Run from source via Gradle: <code>./gradlew :composeApp:run</code>",
+        desktop_checking: "Checking Desktop builds (Windows / macOS / Linux) in latest release...",
+        desktop_found: "Desktop build available on <strong>{dTag}</strong>:",
+        desktop_found_older: "Desktop build available on <strong>{dTag}</strong> ({latestTag} is Android-only):",
+        desktop_none: "No Desktop build in recent releases yet. Run from source via Gradle: <code>./gradlew :desktopApp:run</code>",
         desktop_error: "Could not check Desktop installers. Open All Releases on GitHub.",
         desktop_rate_limit: "GitHub API rate limit reached, please try again shortly.",
         desktop_build_btn: "Build from Source Guide",
@@ -1384,7 +1386,7 @@
         f2_t: "Synced Lyrics & Smart Translation",
         f2_d: "Apple Music-style synced lyrics powered by LRCLIB & HiFi-lyrics with multi-language translation support.",
         f3_t: "24/7 Auto-Heal Live Radio",
-        f3_d: "Enjoy 14 Lofi, Jazz, Pop Hits, and global news live stations verified automatically every 2 hours.",
+        f3_d: "Enjoy Lofi, Jazz, Pop Hits, and global news live stations verified automatically every 2 hours.",
         f4_t: "100+ Country Music Charts",
         f4_d: "Explore Top 50 Indonesia, Global, Korea, Japan, and 100+ countries synced directly from YouTube Music.",
         f5_t: "Offline Cache & Listen Together",
@@ -1479,6 +1481,8 @@
       releasesErrorType: null,
       releases: [],
       bestApk: null,
+      bestApkLabel: "Universal",
+      hasSplitApks: false,
       abiUrls: {},
       latestTag: "",
       desktopTag: "",
@@ -1697,7 +1701,12 @@
       abiLinks.forEach((link) => {
         const a = link.dataset.abi;
         link.textContent = abiLabels[a] || a;
-        link.classList.toggle("active", !state.isDesktopPlatform && state.abiDetected && a === state.abi);
+        const hideNonUniversal = state.releasesStatus === "ready" && !state.hasSplitApks && a !== "universal";
+        link.hidden = hideNonUniversal;
+        const isCurrent = state.hasSplitApks
+          ? (!state.isDesktopPlatform && state.abiDetected && a === state.abi)
+          : (a === "universal");
+        link.classList.toggle("active", isCurrent);
         link.href = state.abiUrls[a] || RELEASES_FALLBACK_URL;
       });
 
@@ -1713,18 +1722,20 @@
         btn.href = safeUrl(state.bestApk.browser_download_url) || RELEASES_FALLBACK_URL;
         btn.textContent = t("download_btn_ready", {
           tag: state.latestTag,
-          abi: state.abi,
+          abi: state.bestApkLabel,
           size: sizeMb
         });
         if (state.isDesktopPlatform) {
           info.textContent = t("version_desktop_hint", { tag: state.latestTag });
+        } else if (!state.hasSplitApks) {
+          info.textContent = t("version_ready_universal", { tag: state.latestTag });
         } else if (state.abiDetected) {
           info.textContent = t("version_ready_auto", { tag: state.latestTag, abi: state.abi });
         } else {
           info.textContent = t("version_ready_rec", { tag: state.latestTag, abi: state.abi });
         }
       } else {
-        btn.href = `https://github.com/saferill/HiFi/releases/latest/download/androidApp-${encodeURIComponent(state.abi)}-release.apk`;
+        btn.href = "https://github.com/saferill/HiFi/releases/latest/download/HiFi-foss-androidApp-universal-release.apk";
         btn.textContent = t("download_btn_idle");
         info.textContent = t("version_fallback", { abi: state.abi });
       }
@@ -1778,7 +1789,11 @@
         .filter(Boolean)
         .slice(0, 12);
       const items = lines.map((l) => {
-        const clean = l.replace(/^[-*•]\s+/, "").replace(/^#+\s+/, "");
+        const clean = l
+          .replace(/^[-*•]\s+/, "")
+          .replace(/^#+\s+/, "")
+          .replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>")
+          .replace(/`([^`]+)`/g, "<code>$1</code>");
         return `<li>${clean}</li>`;
       }).join("");
       return `<ul>${items}</ul>`;
@@ -1830,8 +1845,8 @@
         rPill.textContent = `${state.stations.length} LIVE`;
         rNote.hidden = true;
       } else {
-        rStat.textContent = "14";
-        rPill.textContent = "14 LIVE";
+        rStat.textContent = "12";
+        rPill.textContent = "12 LIVE";
         if (state.radioStatus === "empty" || state.radioStatus === "error") {
           rNote.textContent = t("stat_live_unavailable");
           rNote.hidden = false;
@@ -2264,12 +2279,19 @@
         if (latest) {
           state.latestTag = latest.tag_name || "";
           const assets = Array.isArray(latest.assets) ? latest.assets : [];
+          const apkAssets = assets.filter((a) => a.name && a.name.endsWith(".apk"));
+          state.hasSplitApks = ["arm64-v8a", "armeabi-v7a", "x86_64"].some((arch) =>
+            apkAssets.some((a) => a.name.includes(arch))
+          );
           const findApk = (arch) =>
-            assets.find((a) => a.name && a.name.includes(arch) && a.name.endsWith(".apk")) ||
-            assets.find((a) => a.name && a.name.includes("universal") && a.name.endsWith(".apk")) ||
-            assets.find((a) => a.name && a.name.endsWith(".apk"));
+            apkAssets.find((a) => a.name.includes(arch)) ||
+            apkAssets.find((a) => a.name.includes("universal")) ||
+            apkAssets[0];
 
           state.bestApk = findApk(state.abi) || null;
+          state.bestApkLabel = state.bestApk && state.bestApk.name.includes(state.abi)
+            ? state.abi
+            : "Universal";
           ["arm64-v8a", "armeabi-v7a", "x86_64", "universal"].forEach((a) => {
             const match = findApk(a);
             if (match && safeUrl(match.browser_download_url)) {
@@ -2277,7 +2299,11 @@
             }
           });
 
-          const isDesktopAsset = (a) => a && a.name && /\.(exe|msi|dmg|appimage|deb|rpm)$/i.test(a.name);
+          const isDesktopAsset = (a) =>
+            a &&
+            a.name &&
+            (/\.(exe|msi|dmg|appimage|deb|rpm)$/i.test(a.name) ||
+              (/\.zip$/i.test(a.name) && /(windows|win64|win32|macos|linux|desktop|portable)/i.test(a.name)));
           const desktopRelease = state.releases.find((r) => (r.assets || []).some(isDesktopAsset));
           if (desktopRelease) {
             state.desktopTag = desktopRelease.tag_name || "";
