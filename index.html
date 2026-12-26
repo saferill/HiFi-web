@@ -1127,6 +1127,14 @@
           <summary data-i18n="q4">Bagaimana jika radio live atau tangga lagu bermasalah?</summary>
           <p data-i18n="a4">Bot otomatis di GitHub Actions mengecek dan menyembuhkan link radio serta tangga lagu setiap 2 jam sekali. Cukup tutup dan buka ulang aplikasi untuk menyegarkan cache.</p>
         </details>
+        <details id="desktop-login">
+          <summary data-i18n="q5">Bagaimana cara login YouTube atau Discord di HiFi Desktop (Windows)?</summary>
+          <p data-i18n="a5">HiFi Desktop tidak membawa WebView bawaan agar ukurannya tetap ringan. Untuk login YouTube Music, gunakan fitur <strong>Sync Login dari HiFi Android</strong> di halaman Login Desktop (pindai QR / masukkan kode dari HP yang sudah login), atau tempel cookie sesi YouTube Music secara manual. Untuk Discord Rich Presence, buka <strong>Settings → Discord</strong> lalu masukkan token akun atau aktifkan RPC lokal.</p>
+        </details>
+        <details id="import-guide">
+          <summary data-i18n="q6">Bagaimana cara backup dan import playlist di HiFi?</summary>
+          <p data-i18n="a6">Kamu dapat membackup seluruh pustaka lokal (playlist, lagu favorit, dan riwayat) lewat <strong>Settings → Backup &amp; Restore</strong> ke file <code>.backup</code>, lalu memulihkannya di perangkat lain. Untuk import playlist, gunakan file ekspor format HiFi yang valid melalui menu <strong>Library → Import</strong>.</p>
+        </details>
       </div>
     </section>
     <!-- Community & Support -->
@@ -1333,7 +1341,11 @@
         q3: "Apakah HiFi tersedia di F-Droid?",
         a3: "HiFi saat ini sedang dalam tahap pengajuan resmi untuk masuk ke katalog F-Droid agar pembaruan aplikasi ke depannya makin mudah dan terverifikasi.",
         q4: "Bagaimana jika radio live atau tangga lagu bermasalah?",
-        a4: "Bot otomatis di GitHub Actions mengecek dan menyembuhkan link radio serta tangga lagu setiap 2 jam sekali. Cukup tutup dan buka ulang aplikasi untuk menyegarkan cache."
+        a4: "Bot otomatis di GitHub Actions mengecek dan menyembuhkan link radio serta tangga lagu setiap 2 jam sekali. Cukup tutup dan buka ulang aplikasi untuk menyegarkan cache.",
+        q5: "Bagaimana cara login YouTube atau Discord di HiFi Desktop (Windows)?",
+        a5: "HiFi Desktop tidak membawa WebView bawaan agar ukurannya tetap ringan. Untuk login YouTube Music, gunakan fitur <strong>Sync Login dari HiFi Android</strong> di halaman Login Desktop (pindai QR / masukkan kode dari HP yang sudah login), atau tempel cookie sesi YouTube Music secara manual. Untuk Discord Rich Presence, buka <strong>Settings → Discord</strong> lalu masukkan token akun atau aktifkan RPC lokal.",
+        q6: "Bagaimana cara backup dan import playlist di HiFi?",
+        a6: "Kamu dapat membackup seluruh pustaka lokal (playlist, lagu favorit, dan riwayat) lewat <strong>Settings → Backup &amp; Restore</strong> ke file <code>.backup</code>, lalu memulihkannya di perangkat lain. Untuk import playlist, gunakan file ekspor format HiFi yang valid melalui menu <strong>Library → Import</strong>."
       },
       en: {
         doc_title: "HiFi [HI-RES] — Ad-Free Open-Source Music Player",
@@ -1468,7 +1480,11 @@
         q3: "Is HiFi available on F-Droid?",
         a3: "HiFi is currently in the official F-Droid submission process so future installs and updates are even easier and reproducibly verified.",
         q4: "What if a live radio or chart stops working?",
-        a4: "Automated GitHub Actions bots check and heal radio and chart links every 2 hours. Simply restart the app to refresh its local config cache."
+        a4: "Automated GitHub Actions bots check and heal radio and chart links every 2 hours. Simply restart the app to refresh its local config cache.",
+        q5: "How do I log in to YouTube or Discord on HiFi Desktop (Windows)?",
+        a5: "HiFi Desktop omits an embedded WebView to stay lightweight. To sign in to YouTube Music, use <strong>Sync Login from HiFi Android</strong> on the Desktop login screen (scan the QR / enter the code from your signed-in phone), or paste your YouTube Music session cookie manually. For Discord Rich Presence, open <strong>Settings → Discord</strong> to configure your token or local RPC.",
+        q6: "How do I back up and import playlists in HiFi?",
+        a6: "You can back up your entire local library (playlists, favorites, and history) via <strong>Settings → Backup &amp; Restore</strong> to a <code>.backup</code> file and restore it on another device. To import playlists, select a valid HiFi export file under <strong>Library → Import</strong>."
       }
     };
 
@@ -2390,6 +2406,14 @@
     // Boot
     applyLang(state.lang);
     resolveDeepLink();
+    (function openFaqAnchor() {
+      const id = (window.location.hash || "").slice(1);
+      const el = id ? document.getElementById(id) : null;
+      if (el && el.tagName === "DETAILS") {
+        el.open = true;
+        el.scrollIntoView({ behavior: "smooth", block: "center" });
+      }
+    })();
     detectDeviceArch().then(loadReleases);
     loadRadios();
     loadCharts();
